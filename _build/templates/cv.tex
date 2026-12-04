@@ -132,6 +132,11 @@ Citations = << profile.metrics.citations >>; h-index = << profile.metrics.h_inde
 << publist('Book Chapters \\& Review Articles', 'book-chapters-review-articles', pubs.chapter) >>
 \medskip
 
+<% if pubs['editor-reviewed'] %>
+<< publist('Editor-Reviewed Proceedings \\& Articles', 'editor-reviewed-proceedings-articles', pubs['editor-reviewed']) >>
+\medskip
+
+<% endif %>
 << publist('Institutional \\& Technical Reports', 'institutional-technical-reports', pubs.report) >>
 \medskip
 
