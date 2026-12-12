@@ -120,7 +120,7 @@ Citations = << profile.metrics.citations >>; h-index = << profile.metrics.h_inde
 \pdfbookmark[2]{<< title | replace('\\&', 'and') >>}{<< bookmark >>}
 {\large\textbf{<< title >>}}
 
-\begin{enumerate}[leftmargin=*,nosep]
+\begin{enumerate}[leftmargin=*,nosep,beginpenalty=10000]
 <% for p in items %>
     \item << r.cite(p) >>
 <% endfor %>
@@ -129,14 +129,14 @@ Citations = << profile.metrics.citations >>; h-index = << profile.metrics.h_inde
 << publist('Peer-Reviewed Journal Articles', 'peer-reviewed-journal-articles', pubs.journal) >>
 \medskip
 
-<< publist('Book Chapters \\& Review Articles', 'book-chapters-review-articles', pubs.chapter) >>
-\medskip
-
 <% if pubs['editor-reviewed'] %>
 << publist('Editor-Reviewed Proceedings \\& Articles', 'editor-reviewed-proceedings-articles', pubs['editor-reviewed']) >>
 \medskip
 
 <% endif %>
+<< publist('Book Chapters \\& Review Articles', 'book-chapters-review-articles', pubs.chapter) >>
+\medskip
+
 << publist('Institutional \\& Technical Reports', 'institutional-technical-reports', pubs.report) >>
 \medskip
 
