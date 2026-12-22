@@ -7,14 +7,19 @@
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 \urlstyle{same}
 \usepackage[shortlabels]{enumitem}
+\setlist{beginpenalty=10000}  % never break a page between a heading and its list
 \usepackage{longtable}
 \linespread{0.95}
 \setlength{\parskip}{0.5em}
 \setlength{\parindent}{0pt}
+% \needroom{length}: start a new page if less than this is left (needspace.sty also invites breaks where there is room)
+\newcommand{\needroom}[1]{\par\penalty0\begingroup
+  \setlength{\dimen0}{#1}\dimen2=\pagegoal\advance\dimen2-\pagetotal
+  \ifdim\dimen0>\dimen2\break\fi\endgroup}
 
 \usepackage{hyperxmp}
 \hypersetup{
-  pdftitle   = {Steinmetz CV 2026-11},
+  pdftitle   = {Steinmetz CV 2026-12},
   pdfauthor  = {Andrew J. Steinmetz},
   pdfsubject = {Curriculum Vitae},
   pdfkeywords = {
@@ -33,13 +38,13 @@
 
 \begin{center}
     {\Large\textbf{Andrew James Steinmetz, Ph.D.}}\\[0.5em]
-    {\large Curriculum Vitae -- Last Updated November 2026}
+    {\large Curriculum Vitae -- Last Updated December 2026}
 \end{center}
 
 {\normalsize
 \begin{center}
     \begin{tabular}{@{}p{2.0cm} p{5.5cm} p{2.0cm} p{5.5cm}@{}}
-        \textbf{Email:} & \href{mailto:ajsteinmetz511@gmail.com}{ajsteinmetz511@gmail.com} &
+        \textbf{Email:} & \href{mailto:ajsteinmetz@gatech.edu}{ajsteinmetz@gatech.edu} &
         \textbf{Website:} & \href{https://ajsteinmetz.github.io/}{https://ajsteinmetz.github.io/} \\
         \textbf{LinkedIn:} & \href{https://www.linkedin.com/in/ajsteinmetz/}{linkedin.com/in/ajsteinmetz} &
         \textbf{ORCID:} & \href{https://orcid.org/0000-0001-5474-2649}{0000-0001-5474-2649} \\
@@ -50,8 +55,8 @@
 \medskip
 
 
-\pdfbookmark[1]{Employment}{employment}
-{\Large\textbf{Employment}}
+\pdfbookmark[1]{Academic Appointments}{academic-appointments}
+{\Large\textbf{Academic Appointments}}
 
 {\normalsize
 \begin{tabular}{@{}p{3.8cm} p{4.4cm} p{5.3cm} p{3.0cm}@{}}
@@ -59,15 +64,17 @@
     \textbf{Position Title} & \textbf{Department} & \textbf{Institution} & \textbf{Dates} \\
     \midrule
     Academic Professional & School of Physics & Georgia Institute of Technology & {\small Jan~2026--present} \\
-    Global Professor\(^{\rm a}\) & Arizona College of Tech. & Hebei University of Technology & {\small Feb~2024--Jun~2025} \\
-    Global Professor\(^{\rm a}\) & Dept. of Physics & University of Arizona & {\small Nov~2023--Jun~2025} \\
+    Associate\(^{\rm a}\) & Dept. of Physics & University of Arizona & {\small Jul~2025--present} \\
+    Global Professor\(^{\rm b}\) & Arizona College of Tech. & Hebei University of Technology & {\small Feb~2024--Jun~2025} \\
+    Global Professor\(^{\rm b}\) & Dept. of Physics & University of Arizona & {\small Nov~2023--Jun~2025} \\
     Adjunct Faculty & Physics/Astronomy Dept. & Pima Community College & {\small Jun~2020--Dec~2023} \\
     \bottomrule
 \end{tabular}
 }
 
 \begin{itemize}[leftmargin=*,nosep]
-    \item[\(^{\rm a}\)] {\small Joint international faculty appointment}
+    \item[\(^{\rm a}\)] {\small Designated Campus Colleague (unpaid affiliation)}
+    \item[\(^{\rm b}\)] {\small Joint international faculty appointment}
 \end{itemize}
 
 \medskip
@@ -80,17 +87,17 @@
     \toprule
     \textbf{Degree} & \textbf{Field} & \textbf{Institution} & \textbf{Dates} \\
     \midrule
-    Ph.D. & Physics & University of Arizona\(^{\rm b,c}\) & Dec~2023 \\
-    B.S. & Physics & University of Arizona\(^{\rm d}\) & May~2014 \\
+    Ph.D. & Physics & University of Arizona\(^{\rm c,d}\) & Dec~2023 \\
+    B.S. & Physics & University of Arizona\(^{\rm e}\) & May~2014 \\
     B.S. & Chemical Engineering & University of Arizona & May~2014 \\
     \bottomrule
 \end{tabular}
 }
 
 \begin{itemize}[leftmargin=*,nosep]
-    \item[\(^{\rm b}\)] {\small Graduate Teaching Assistant, Dept. of Physics, Dept. of Chem. \& Biochem., University of Arizona (2017--2023)}
-    \item[\(^{\rm c}\)] {\small Graduate Research Assistant, Dept. of Physics, University of Arizona (2015--2017)}
-    \item[\(^{\rm d}\)] {\small Research Technician (postbaccalaureate), ATLAS Collaboration, Dept. of Physics, University of Arizona (2014)}
+    \item[\(^{\rm c}\)] {\small Graduate Teaching Assistant, Dept. of Physics, Dept. of Chem. \& Biochem., University of Arizona (2017--2023)}
+    \item[\(^{\rm d}\)] {\small Graduate Research Assistant, Dept. of Physics, University of Arizona (2015--2017)}
+    \item[\(^{\rm e}\)] {\small Research Technician (postbaccalaureate), ATLAS Collaboration, Dept. of Physics, University of Arizona (2014)}
 \end{itemize}
 
 \medskip
@@ -119,12 +126,12 @@
 \pdfbookmark[1]{Publications}{publications}
 {\Large\textbf{Publications}}
 
-Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJBK1GIAAAAJ}{Google Scholar}, Nov~2026). See also \href{https://inspirehep.net/authors/1796313}{INSPIRE-HEP} and \href{https://arxiv.org/a/steinmetz_a_1.html}{arXiv}.
+Citations = 155; h-index = 8 (\href{https://scholar.google.com/citations?user=fJBK1GIAAAAJ}{Google Scholar}, Dec~2026). See also \href{https://inspirehep.net/authors/1796313}{INSPIRE-HEP} and \href{https://arxiv.org/a/steinmetz_a_1.html}{arXiv}.
 
-\pdfbookmark[2]{Peer-Reviewed Journal Articles}{peer-reviewed-journal-articles}
-{\large\textbf{Peer-Reviewed Journal Articles}}
+\pdfbookmark[2]{Journal Articles (Peer-Reviewed)}{journal-articles}
+{\large\textbf{Journal Articles (Peer-Reviewed)}}
 
-\begin{enumerate}[leftmargin=*,nosep,beginpenalty=10000]
+\begin{enumerate}[leftmargin=*,nosep]
     \item Rafelski, J., \textbf{Steinmetz, A.~J.} Science of Nuclear Fusion: Insights and Ideas. \textit{Particles} 9, 94 (2026). \href{https://doi.org/10.3390/particles9040094}{\nolinkurl{10.3390/particles9040094}}. \href{https://arxiv.org/abs/2609.01366}{\nolinkurl{arXiv:2609.01366}}. \href{https://github.com/ajsteinmetz/fusion-insights}{\nolinkurl{github:fusion-insights}}.
     \item \textbf{Steinmetz, A.}, Rafelski, J. Short note on spin magnetization in QGP. \textit{Eur. Phys. J. Spec. Top.} 234, 2919--2929 (2025). \href{https://doi.org/10.1140/epjs/s11734-025-01625-9}{\nolinkurl{10.1140/epjs/s11734-025-01625-9}}. \href{https://arxiv.org/abs/2502.05052}{\nolinkurl{arXiv:2502.05052}}. \href{https://github.com/ajsteinmetz/short-note-qgp}{\nolinkurl{github:short-note-qgp}}.
     \item Birrell, J., Formanek, M., \textbf{Steinmetz, A.}, Yang, C.~T., Rafelski, J. Fermi-Dirac Integrals in Degenerate Regimes: Novel Asymptotic Expansion. \textit{Int. J. Theor. Phys.} 63, 163 (2024). \href{https://doi.org/10.1007/s10773-024-05695-8}{\nolinkurl{10.1007/s10773-024-05695-8}}. \href{https://arxiv.org/abs/2405.05287}{\nolinkurl{arXiv:2405.05287}}. \href{https://github.com/ajsteinmetz/fermi-distribution}{\nolinkurl{github:fermi-distribution}}.
@@ -140,31 +147,21 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
 
 \medskip
 
-\pdfbookmark[2]{Editor-Reviewed Proceedings and Articles}{editor-reviewed-proceedings-articles}
-{\large\textbf{Editor-Reviewed Proceedings \& Articles}}
+\pdfbookmark[2]{Review Articles (Peer-Reviewed)}{review-articles}
+{\large\textbf{Review Articles (Peer-Reviewed)}}
 
-\begin{enumerate}[leftmargin=*,nosep,beginpenalty=10000]
-    \item \textbf{Steinmetz, A.~J.} Could You Hear a Compact-Binary Merger? An Audibility Map. \textit{Res. Notes AAS}, in press (2026). \href{https://arxiv.org/abs/2612.12380}{\nolinkurl{arXiv:2612.12380}}.
-\end{enumerate}
-
-\medskip
-
-\pdfbookmark[2]{Review Articles}{review-articles}
-{\large\textbf{Review Articles}}
-
-\begin{enumerate}[leftmargin=*,nosep,beginpenalty=10000]
+\begin{enumerate}[leftmargin=*,nosep]
     \item Rafelski, J., Birrell, J., Grayson, C., \textbf{Steinmetz, A.}, Yang, C.~T. Quarks to Cosmos: Particles and plasma in cosmological evolution. \textit{Eur. Phys. J. Spec. Top.} 234, 1125--1329 (2025). \href{https://doi.org/10.1140/epjs/s11734-025-01470-w}{\nolinkurl{10.1140/epjs/s11734-025-01470-w}}. \href{https://arxiv.org/abs/2409.19031}{\nolinkurl{arXiv:2409.19031}}. \href{https://github.com/ajsteinmetz/thesis-collab-project}{\nolinkurl{github:thesis-collab-project}}.
     \item Rafelski, J., Birrell, J., \textbf{Steinmetz, A.}, Yang, C.~T. A Short Survey of Matter-Antimatter Evolution in the Primordial Universe. \textit{Universe} 9, 309 (2023). \href{https://doi.org/10.3390/universe9070309}{\nolinkurl{10.3390/universe9070309}}. \href{https://arxiv.org/abs/2305.09055}{\nolinkurl{arXiv:2305.09055}}. \href{https://github.com/ajsteinmetz/a-short-survey}{\nolinkurl{github:a-short-survey}}.
 \end{enumerate}
 
 \medskip
 
-\pdfbookmark[2]{Institutional and Technical Reports}{institutional-technical-reports}
-{\large\textbf{Institutional \& Technical Reports}}
+\pdfbookmark[2]{Proceedings, Notes and Technical Reports}{proceedings-notes-technical-reports}
+{\large\textbf{Proceedings, Notes \& Technical Reports}}
 
-\begin{enumerate}[leftmargin=*,nosep,beginpenalty=10000]
-    \item \textbf{Steinmetz, A.} Career and Education Outcomes for Georgia Tech Physics Graduates. Internal report (School of Physics), Georgia Institute of Technology, Atlanta, GA, 2026.
-    \item \textbf{Steinmetz, A.} Status and Outlook of PHYS 381/382: Methods in Experimental Physics I/II at ACT\slash HEBUT. Internal report (curricular and equipment proposal; \$36,000), University of Arizona, Tucson, AZ, 2025.
+\begin{enumerate}[leftmargin=*,nosep]
+    \item \textbf{Steinmetz, A.~J.} Could You Hear a Compact-Binary Merger? An Audibility Map. \textit{Res. Notes AAS}, in press (2026). \href{https://arxiv.org/abs/2612.12380}{\nolinkurl{arXiv:2612.12380}}.
     \item ATLAS Collaboration (coauthor: \textbf{Steinmetz, A.}). Large Eta Task Force Report. ATL-UPGRADE-INT-2015-001, CERN, Geneva, Switzerland, 2015. \href{https://cds.cern.ch/record/2020591}{\nolinkurl{https://cds.cern.ch/record/2020591}}.
 \end{enumerate}
 
@@ -173,7 +170,7 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
 \pdfbookmark[2]{Works in Progress}{works-in-progress}
 {\large\textbf{Works in Progress}}
 
-\begin{enumerate}[leftmargin=*,nosep,beginpenalty=10000]
+\begin{enumerate}[leftmargin=*,nosep]
     \item \textbf{Steinmetz, A.~J.}, Labun, L., Formanek, M.~S., Price, W., Grayson, C., Rafelski, J. Particle Dynamics and Radiation in Strong Fields: Classical and Quantum Physics. In preparation for \textit{Eur. Phys. J. C} (2027).
     \item \textbf{Steinmetz, A.~J.}, Rafelski, J. Exploration of secondary and spiked burn of tritium and helium-3 in deuteron plasmas. In preparation for \textit{Proc. SPIE} (2027).
     \item \textbf{Steinmetz, A.~J.} Relativistic limits on spin magnetization of dense matter-antimatter plasmas. In preparation for \textit{Phys. Rev. D} (2027).
@@ -184,14 +181,11 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
 \pdfbookmark[1]{Conference Presentations and Talks}{conference-presentations-talks}
 {\Large\textbf{Conference Presentations \& Talks}}
 
-\pdfbookmark[2]{Talks Presented by Steinmetz}{talks-presented-by-steinmetz}
-{\large\textbf{Talks Presented by Steinmetz, A.}}
+\pdfbookmark[2]{Research Talks}{research-talks}
+{\large\textbf{Research Talks}}
 
 \begin{enumerate}[leftmargin=*,nosep]
-    \item \textbf{Steinmetz, A.} From the Big Bang to Your Backyard. \textit{Johns Creek High School Astronomy Club}, Johns Creek, GA, November 11, 2026. Invited outreach talk. \href{https://doi.org/10.5281/zenodo.24146669}{\nolinkurl{10.5281/zenodo.24146669}}.
-    \item \textbf{Steinmetz, A.} Impact of AI on Education and Professional Careers. \textit{GRIT}, Tampa, FL, October 16, 2025. Invited talk (honorarium). \href{https://doi.org/10.13140/RG.2.2.28318.60486}{\nolinkurl{10.13140/RG.2.2.28318.60486}}.
-    \item \textbf{Steinmetz, A.} Physics Lab, Journal Club, and AI Tools. \textit{Cross College Faculty Forum (CCFF)}, Arizona College of Technology, Hebei University of Technology, Tianjin, China, April 11, 2025.
-    \item \textbf{Steinmetz, A.} UA-HEBUT Pedagogical Adventures. \textit{Cross College Faculty Forum (CCFF)}, Arizona College of Technology, Hebei University of Technology, Tianjin, China, November 15, 2024.
+    \item \textbf{Steinmetz, A.} Can spin magnetization seed cosmic magnetic fields? Relativistic limits from the quark-gluon plasma to electron-positron annihilation. \textit{APS Global Physics Summit 2027}, Atlanta, GA, April 13, 2027. Accepted.
     \item \textbf{Steinmetz, A.} Modern topics in relativistic spin dynamics and magnetism. \textit{Ph.D. Dissertation Defense}, University of Arizona, Tucson, AZ, October 27, 2023. \href{https://doi.org/10.5281/zenodo.23873357}{\nolinkurl{10.5281/zenodo.23873357}}.
     \item \textbf{Steinmetz, A.}, Yang, C.~T., Rafelski, J. Primordial Cosmic Magnetism. \textit{SMT 30th Anniversary Steward Observatory Symposium}, University of Arizona, Tucson, AZ, September 22, 2023. \href{https://doi.org/10.13140/RG.2.2.19213.24806}{\nolinkurl{10.13140/RG.2.2.19213.24806}}.
     \item \textbf{Steinmetz, A.}, Yang, C.~T., Rafelski, J. Magnetism in the Cosmic Plasma Epoch. \textit{ELI-Beamlines Strong Fields Frontiers}, The Extreme Light Infrastructure ERIC, Prague, Czech Republic, June 13, 2023. \href{https://doi.org/10.13140/RG.2.2.32635.02087}{\nolinkurl{10.13140/RG.2.2.32635.02087}}.
@@ -199,44 +193,53 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
     \item \textbf{Steinmetz, A.} Relativistic Two-Body Quantum Mechanics. University of Arizona, Tucson, AZ, March 2017.
 \end{enumerate}
 
-\pdfbookmark[2]{Talks Co-Prepared by Steinmetz}{talks-co-prepared-by-steinmetz}
-{\large\textbf{Talks Co-Prepared by Steinmetz, A. (Presented by Others)}}
+\pdfbookmark[2]{Education Talks}{education-talks}
+{\large\textbf{Education Talks}}
 
 \begin{enumerate}[leftmargin=*,nosep]
-    \item Rafelski, J. (presenter), Yang, C.~T., \textbf{Steinmetz, A.} Non-Stationary Quark-gluon Plasma in the Universe. \textit{Hungarian-German WE-Heraeus Seminar}, Goerlitz \& HZDR Dresden, Germany, June 24, 2025. \href{https://doi.org/10.13140/RG.2.2.21726.75844}{\nolinkurl{10.13140/RG.2.2.21726.75844}}.
-    \item Rafelski, J. (presenter), Yang, C.~T., \textbf{Steinmetz, A.} Thermal Non-equilibrium and Quark-gluon Plasma. \textit{Joint European Thermodynamics Conference (JETC 2025)}, Belgrade, Serbia, May 28, 2025. \href{https://doi.org/10.13140/RG.2.2.25443.05922}{\nolinkurl{10.13140/RG.2.2.25443.05922}}.
-    \item Rafelski, J. (presenter), Birrell, J., Grayson, C., \textbf{Steinmetz, A.}, Yang, C.~T., Foster, S. Quarks to Cosmos: Particles and Plasma in Cosmological Evolution. \textit{16th Conference on Quark Confinement and the Hadron Spectrum (QCHSC 2024)}, University of Adelaide, Cairns, Australia, August 9, 2024. \href{https://doi.org/10.13140/RG.2.2.19642.30407}{\nolinkurl{10.13140/RG.2.2.19642.30407}}.
-    \item Rafelski, J. (presenter), Yang, C.~T., Birrell, J., Grayson, C., Foster, S., \textbf{Steinmetz, A.} Particles \& Plasmas in the First Hour of the Universe. \textit{Particles \& Plasmas Symposium (PP2024)}, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary, June 11, 2024. \href{https://doi.org/10.13140/RG.2.2.22997.74727}{\nolinkurl{10.13140/RG.2.2.22997.74727}}.
-    \item Rafelski, J. (presenter), \textbf{Steinmetz, A.} Space-time, Acceleration and Matter. The Extreme Light Infrastructure ERIC, Prague, Czech Republic, December 2022. \href{https://doi.org/10.13140/RG.2.2.25933.76001}{\nolinkurl{10.13140/RG.2.2.25933.76001}}.
-    \item Rafelski, J. (presenter), Yang, C.~T., Birrell, J., Grayson, C., \textbf{Steinmetz, A.} Particles and Plasmas in the Universe. \textit{22nd Zim\'{a}nyi School Winter Workshop on Heavy Ion Physics}, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary, December 2022. \href{https://doi.org/10.13140/RG.2.2.27611.48160}{\nolinkurl{10.13140/RG.2.2.27611.48160}}.
-    \item Rafelski, J. (presenter), \textbf{Steinmetz, A.} Strong Field Physics: Report on Frankfurt School and Current Arizona Effort. \textit{Margaret Island Symposium on Particles \& Plasmas (PP2022)}, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary, May 17, 2022. \href{https://doi.org/10.13140/RG.2.2.13363.13600}{\nolinkurl{10.13140/RG.2.2.13363.13600}}.
+    \item \textbf{Steinmetz, A.} Impact of AI on Education and Professional Careers. \textit{GRIT}, Tampa, FL, October 16, 2025. Invited talk (honorarium). \href{https://doi.org/10.13140/RG.2.2.28318.60486}{\nolinkurl{10.13140/RG.2.2.28318.60486}}.
+    \item \textbf{Steinmetz, A.} Physics Lab, Journal Club, and AI Tools. \textit{Cross College Faculty Forum (CCFF)}, Arizona College of Technology, Hebei University of Technology, Tianjin, China, April 11, 2025.
+    \item \textbf{Steinmetz, A.} UA-HEBUT Pedagogical Adventures. \textit{Cross College Faculty Forum (CCFF)}, Arizona College of Technology, Hebei University of Technology, Tianjin, China, November 15, 2024.
 \end{enumerate}
 
-\noindent In addition, I have closely collaborated on preparing research and academic talks delivered at the following conferences/institutes: Deutsche Elektronen-Synchrotron/DESY (2024), Margaret Island Symposium on Particles \& Plasmas (PP2023), Polish Academy of Sciences at Warsaw University (2023), XI International Conference on New Frontiers in Physics (ICNFP 2022), University of Arizona (2022), Hungarian Academy of Sciences (2022), Institute of Theoretical Physics Uniwersytet Wroc\l{}awski (2022), 21st Zim\'{a}nyi School Winter Workshop on Heavy Ion Physics (2021), 4th LeCosPA Symposium (2021).
+\noindent Also co-author of 9 presentations given by collaborators (2022--2027); see the \href{https://ajsteinmetz.github.io/talks.html}{full list of talks}.
 
 \medskip
 
 \pdfbookmark[1]{Grants and Awards}{grants-awards}
 {\Large\textbf{Grants \& Awards}}
 
+\pdfbookmark[2]{Project Grants}{awards-1}
+{\large\textbf{Project Grants}}
+
 \begin{itemize}[leftmargin=*,nosep]
     \item PI. Fusion-product burn in compressed deuterium fuel, toward tritium-lean inertial fusion energy. Seed Grant, School of Physics, Georgia Institute of Technology, \$11,355 (2026--2027).
     \item Team member (lab design advisor); PI: Sell, P. Creating an Introductory Astronomy Course. Provost Teaching and Learning Initiative Grant, Georgia Institute of Technology, \$21,250 (2026--2027).
-    \item ChatGPT for Academic Researchers Grant, OpenAI, in-kind ChatGPT access for research team (2026--2027). \href{https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers}{Link}.
+\end{itemize}
+
+\pdfbookmark[2]{Awards and Other Support}{awards-2}
+{\large\textbf{Awards \& Other Support}}
+
+\begin{itemize}[leftmargin=*,nosep]
+    \item ChatGPT for Academic Researchers Grant, OpenAI, in-kind ChatGPT Plus access (2026--2027). \href{https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers}{Link}.
     \item Young Researcher Meeting Grant, European Physical Journal (EPJ), Springer-Verlag, travel to \textit{Margaret Island Symposium on Particles \& Plasmas (PP2023)}, Budapest, Hungary (2023).
     \item Fanfare Graduate Travel Award, University of Arizona, travel to \textit{Margaret Island Symposium on Particles \& Plasmas (PP2023)}, Budapest, Hungary, and \textit{ELI-Beamlines Strong Fields Frontiers}, Prague, Czech Republic (2023).
 \end{itemize}
 
+
 \medskip
 
+% Keep the section heading, key and first course table on one page
+\needroom{13\baselineskip}
 \pdfbookmark[1]{Teaching Experience}{teaching-experience}
 {\Large\textbf{Teaching Experience}}
 
 \textbf{Key:} GT (Georgia Tech), UA (University of Arizona), ACT (Arizona College of Tech.), PCC (Pima Community College)
 
 
+\needroom{9\baselineskip}
 \pdfbookmark[2]{Faculty Courses at GT}{faculty-courses-gt}
-\textbf{Faculty Courses at GT (as Instructor-of-Record)\(^{\rm e}\):}\\
+\textbf{Faculty Courses at GT (as Instructor-of-Record)\(^{\rm f}\):}\\
 {\normalsize
 \begin{tabular}{@{}p{2.5cm} p{6.0cm} p{2.0cm} p{2.0cm} p{3.0cm}@{}}
     \toprule
@@ -251,6 +254,7 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
 \end{tabular}
 }
 
+\needroom{11\baselineskip}
 \pdfbookmark[2]{Faculty Courses at UA and ACT}{faculty-courses-ua-act}
 \textbf{Faculty Courses at UA/ACT (as Instructor-of-Record):}\\
 {\normalsize
@@ -261,19 +265,19 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
     PHYS 371 & Quantum Theory & 1 & 75 & Spring 2025 \\
     PHYS 381 & Methods in Exp. Physics I & 2 & 67 & Spring 2025 \\
     PHYS 321 & Theoretical Mechanics & 2 & 139 & Fall 2024 \\
-    PHYS 382 & Methods in Exp. Physics II\(^{\rm f,g}\) & 2 & 46 & Fall 2024 \\
-    ENGR 498A & Senior Design/Capstone\(^{\rm g,h}\) & 1 & 43 & Fall 2024 \\
+    PHYS 382 & Methods in Exp. Physics II\(^{\rm g,h}\) & 2 & 46 & Fall 2024 \\
+    ENGR 498A & Senior Design/Capstone\(^{\rm h,i}\) & 1 & 43 & Fall 2024 \\
     PHYS 240 & Intro. Electricity \& Magnetism & 3 & 203 & Spring 2024 \\
-    PHYS 381 & Methods in Exp. Physics I\(^{\rm f,g}\) & 2 & 50 & Spring 2024 \\
+    PHYS 381 & Methods in Exp. Physics I\(^{\rm g,h}\) & 2 & 50 & Spring 2024 \\
     \bottomrule
 \end{tabular}
 }
 
 \begin{itemize}[leftmargin=*,nosep]
-    \item[\(^{\rm e}\)] {\small Full teaching record and recent student course evaluations available upon request.}
-    \item[\(^{\rm f}\)] {\small Advanced Physics Laboratory (PHYS 381/382), ACT\slash HEBUT. Developed full-year experimental physics lab curriculum, advising and guidance for the purchasing of over \$14,000 USD (\textyen{}100,000 RMB) in new equipment, and coordinated instruction for 100+ undergraduate students (2024--2025).}
-    \item[\(^{\rm g}\)] {\small First time offered at this institution. Designed, developed, and delivered curriculum.}
-    \item[\(^{\rm h}\)] {\small Senior Design/Capstone (ENGR 498A), ACT\slash HEBUT. Co-developed a one-semester senior design and career preparation curriculum, and coordinated instruction for 40+ undergraduate students (2024).}
+    \item[\(^{\rm f}\)] {\small See the \href{https://ajsteinmetz.github.io/teaching.html}{full teaching record}.}
+    \item[\(^{\rm g}\)] {\small Advanced Physics Laboratory (PHYS 381/382), ACT\slash HEBUT. Developed full-year experimental physics lab curriculum, advised on the purchase of over \$14,000 USD (\textyen{}100,000 RMB) in new equipment, and coordinated instruction for 100+ undergraduate students (2024--2025).}
+    \item[\(^{\rm h}\)] {\small First time offered at this institution. Designed, developed, and delivered curriculum.}
+    \item[\(^{\rm i}\)] {\small Senior Design/Capstone (ENGR 498A), ACT\slash HEBUT. Co-developed a one-semester senior design and career preparation curriculum, and coordinated instruction for 40+ undergraduate students (2024).}
 \end{itemize}
 
 \begin{itemize}[leftmargin=*,nosep]
@@ -283,18 +287,37 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
 
 \medskip
 
+\pdfbookmark[1]{Mentoring and Advising}{mentoring-advising}
+{\Large\textbf{Mentoring \& Advising}}
+
+\begin{itemize}[leftmargin=*,nosep]
+    \item \textbf{Academic/career:} 33 students (31 current)
+    \begin{itemize}[leftmargin=*,nosep]
+        \item 31 students, Physics, Applied Physics, and Astrophysics Advisor, GT (2026--present)
+        \item 2 students, Wildcat Mentor Society, UA (2025--2026)
+    \end{itemize}
+    \item \textbf{Research:} 2 students (1 current), GT (2026--present)
+    \begin{itemize}[leftmargin=*,nosep]
+        \item GT PURA Travel Award (1 student), \textit{2nd European Interstellar Symposium}, Venice, Italy (2026)
+    \end{itemize}
+    \item \textbf{Faculty:} 1 colleague, Academic Professionals and Lecturers (APL) Mentoring Network, GT (2026--present)
+\end{itemize}
+
+\medskip
+
 \pdfbookmark[1]{Academic Service and Associations}{academic-service-associations}
 {\Large\textbf{Academic Service \& Associations}}
 
-\pdfbookmark[2]{Institutional Committees and Appointments}{institutional-committees-appointments}
-{\large\textbf{Institutional Committees \& Appointments}}
+\pdfbookmark[2]{Institutional Service}{institutional-service}
+{\large\textbf{Institutional Service}}
 
 \begin{itemize}[leftmargin=*,nosep]
-    \item Mentor, Academic Professionals and Lecturers (APL) Mentoring Network, Office of Faculty Professional Development, GT (2026--present)
-    \item Member, Academic Faculty Advisory Council (AFAC), College of Science, GT (2026--present)
+    \interlinepenalty=10000  % never split an entry across pages
+    \item Member, Academic Faculty Advisory Council (AFAC), College of Sciences, GT (2026--present)
     \item Member, Academic Program Committee, School of Physics, GT (2026--present)
     \item Member, Undergraduate Advising and Assessment Committee, School of Physics, GT (2026--present)
-    \item Associate, Designated Campus Colleague (DCC), Department of Physics, UA (2025--present)
+    \item Author, \textit{Career and Education Outcomes for Georgia Tech Physics Graduates}, internal report, School of Physics, GT (2026)
+    \item Author, \textit{Status and Outlook of PHYS 381/382: Methods in Experimental Physics I/II at ACT\slash HEBUT}, curricular and equipment proposal (\$36,000 requested), UA (2025)
     \item Member, Faculty Search Committee(s), Department of Physics, UA (2024--2025)
 \end{itemize}
 
@@ -302,7 +325,6 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
 {\large\textbf{Professional Service \& Membership}}
 
 \begin{itemize}[leftmargin=*,nosep]
-    \item Mentor, Wildcat Mentor Society, UA (2025--2026)
     \item Fellow, Career Mentoring Fellows Program, APS (2025--present)
     \item Organizer, Undergraduate Journal Club, ACT\slash HEBUT (2025)
     \item Member, American Physical Society (APS) (2025--present)
@@ -322,12 +344,12 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
 \pdfbookmark[2]{Public Outreach}{public-outreach}
 {\large\textbf{Public Outreach}}
 
-\begin{enumerate}[leftmargin=*,nosep]
-    \item \textbf{Steinmetz, A.} (2026, March 25). Accessibility for LaTeX-Based Teaching. \href{https://ajsteinmetz.github.io/mathematics/2026/03/25/latex-accessibility.html}{Link}
-    \item \textbf{Steinmetz, A.} (2024, November 7). Proving that SU(2) is compact (and other group theory bits). \href{https://ajsteinmetz.github.io/mathematics/2024/11/07/su2-compactness.html}{Link}
-    \item \textbf{Steinmetz, A.} (2024, October 17). Einstein's mass-energy and kinetic energy. \href{https://ajsteinmetz.github.io/physics/2024/10/17/kinetic-energy-coefficient.html}{Link}
-    \item \textbf{Steinmetz, A.} (2024, October 16). Can we ever detect the graviton? \href{https://ajsteinmetz.github.io/physics/2024/10/16/graviton-detector.html}{Link}
-\end{enumerate}
+\begin{itemize}[leftmargin=*,nosep]
+    \item \textbf{Steinmetz, A.} From the Big Bang to Your Backyard. \textit{Johns Creek High School Astronomy Club}, Johns Creek, GA, November 11, 2026. Invited talk. \href{https://doi.org/10.5281/zenodo.24146669}{\nolinkurl{10.5281/zenodo.24146669}}.
+    \item Volunteer, Astronomy Club public nights, GT (2026--present)
+    \item Faculty representative, College of Sciences Explore Open House, GT (2026)
+    \item \textit{Persistent Illusion}, blog on physics and mathematics (2024--present). \href{https://ajsteinmetz.github.io/}{Link}.
+\end{itemize}
 
 \medskip
 
@@ -339,7 +361,7 @@ Citations = 152; h-index = 8 (\href{https://scholar.google.com/citations?user=fJ
     \item Carpineti, A. (2026, December 16). It Is Physically Possible For A Human To Hear The Gravitational Waves Produced By Merging Black Holes, \textit{IFLScience}. \href{https://www.iflscience.com/it-is-physically-possible-for-a-human-to-hear-the-gravitational-waves-produced-by-merging-black-holes-85457}{Link}.
     \item Loeb, A. (2026, December 9). How Far from a Black Hole Merger Can a Human Body Sense the Gravitational Waves?, \textit{Medium}. \href{https://avi-loeb.medium.com/how-far-from-a-black-hole-merger-can-a-human-body-sense-the-gravitational-waves-62aa7f090582}{Link}.
     \item Sanders, K. (2026, October 17). Get curious at GT Astronomy Club's Public Night, \textit{Technique}. \href{https://nique.net/life/get-curious-at-gt-astronomy-clubs-public-night-1792276226255}{Link}.
-    \item Vidal, L. C. (2026, April 6). 2026 Frontiers in Science: Advancing Space Exploration, \textit{Georgia Institute of Technology, College of Science}. \href{https://physics.gatech.edu/news/2026-frontiers-science-advancing-space-exploration-0}{Link}, \href{https://www.flickr.com/photos/gtsciences/albums/72177720332868366/}{Flickr}.
+    \item Vidal, L. C. (2026, April 6). 2026 Frontiers in Science: Advancing Space Exploration, \textit{Georgia Institute of Technology, College of Sciences}. \href{https://physics.gatech.edu/news/2026-frontiers-science-advancing-space-exploration-0}{Link}, \href{https://www.flickr.com/photos/gtsciences/albums/72177720332868366/}{Flickr}.
     \item World Scientific Publishing. (2025, January 9). The International Journal of Modern Physics A (IJMPA) Celebrates 40 Years of Excellence, \textit{LinkedIn}. \href{https://www.linkedin.com/posts/world-scientific-publishing_the-international-journal-of-modern-physics-activity-7282999555967610880-SJ78}{Link}.
     \item Hebei University of Technology. (2024, November 20). Cross-College Faculty Forum between Arizona Tech and Hebei University of Technology successfully held [translated], \textit{Hebei University of Technology News}. \href{https://web.archive.org/web/20250628230434/https://hatech.hebut.edu.cn/xw/62ff3dcc665b453898ec92841d45e0ce.htm}{Link}.
     \item Kong, X. (2024, March 20). Professor Andrew Steinmetz of the University of Arizona Visited the Physics Demonstration and Exploration Laboratory [translated], \textit{Physics Experiments at HEBUT, Hebei University of Technology}. \href{https://web.archive.org/web/20250629152037/https://mp.weixin.qq.com/s?__biz=Mzg4Njg3NjQyMw==&mid=2247484302&idx=1&sn=273f88bc0332d9a34a9fdbee01b196b3&chksm=cf93b3e6f8e43af0b75b832801bbe9e684d258f00c3671e7e625bfccde7c74a387ef9e5a9926&mpshare=1&scene=24&srcid=0320Wt3iZMGOxbLpRBZg9nYA}{Link}.
